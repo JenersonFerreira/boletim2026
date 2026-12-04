@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulta de boletim escolar">
+  <title>Boletim Escolar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topo">
+      <div class="marca">INF</div>
+      <div>
+        <p class="eyebrow">ÁREA DO ALUNO</p>
+        <h1>Informática Desembargador 2026 </h1>
+        <p class="subtitulo">Acompanhe seu desempenho</p>
+      </div>
+    </header>
+
+    <section id="loginCard" class="painel login-card">
+      <h2>Acesse seu boletim</h2>
+      <p>Digite seu nome e seu último nome para consultar suas notas.</p>
+      <form id="loginForm">
+        <label for="nomeAlunoInput">Nome e sobrenome do aluno</label>
+        <input id="nomeAlunoInput" name="nomeAluno" type="text"
+               autocomplete="name" placeholder="Digite seu nome e sobrenome"
+               maxlength="120" required>
+        <small id="loginErro" class="erro" aria-live="polite"></small>
+        <button type="submit">Consultar boletim</button>
+      </form>
+      <p class="demo">Jenerson Ferreira de Lima, então: Jenerson Lima</p>
+    </section>
+
+    <section id="boletim" class="painel boletim" hidden>
+      <div class="boletim-cabecalho">
+        <div>
+          <p class="eyebrow">ANO LETIVO 2026</p>
+          <h2>Desempenho do aluno</h2>
+          <p id="nomeAluno" class="nome-aluno"></p>
+        </div>
+        <button id="sairBtn" class="botao-secundario" type="button">Sair</button>
+      </div>
+
+      <div class="resumo">
+        <div><span>Aluno</span><strong id="resumoNome">—</strong></div>
+        <div><span>Nome do aluno</span><strong id="resumoCpf">—</strong></div>
+        <div><span>Disciplinas</span><strong id="totalMaterias">6</strong></div>
+      </div>
+
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Componente curricular</th>
+              <th>1º bim.</th>
+              <th>2º bim.</th>
+              <th>3º bim.</th>
+              <th>4º bim.</th>
+              <th>Média final</th>
+              <th>Situação</th>
+            </tr>
+          </thead>
+          <tbody id="corpoTabela"></tbody>
+        </table>
+      </div>
+
+      <footer class="rodape-boletim">
+        <p><strong>Critério de aprovação:</strong> média final igual ou superior a 6,00.</p>
+        <p id="dataConsulta"></p>
+      </footer>
+    </section>
+
+    <footer class="rodape-site">Prof.: Jenerrson Ferreira de Lima</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
